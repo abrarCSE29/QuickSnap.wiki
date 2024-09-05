@@ -1,1 +1,1 @@
-Welcome to the QuickSnap wiki!
+# Team and Title details
